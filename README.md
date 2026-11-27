@@ -49,7 +49,13 @@ Business and strategy consultant, builder and entrepreneur working at the inters
   <img src="https://img.shields.io/badge/TwentyCRM-self--hosted-111827?style=for-the-badge" alt="Self-hosted TwentyCRM" />
 </p>
 
-Firm in the Microsoft Suite, including **PowerPoint, Excel, Word and Power Platform**.
+<p align="center">
+  <strong>Microsoft 365</strong><br />
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Word" />
+  <img src="https://img.shields.io/badge/Power_Platform-742774?style=for-the-badge&logo=microsoftpowerplatform&logoColor=white" alt="Power Platform" />
+</p>
 
 ---
 
@@ -58,12 +64,13 @@ Firm in the Microsoft Suite, including **PowerPoint, Excel, Word and Power Platf
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👥 Peak Staff</h3>
-      <p>Shift and allocation management for clubs and associations, with role-based permissions.</p>
+      <h3>👥 Plenari</h3>
+      <p>In stealth. Automatic, rule-based workforce planning for any team that needs the right people in the right place at the right time. Proven at events, Plenari is expanding to service, installation and catering teams.</p>
+      <p>Match people to roles, keep plans up to date when things change, and replace hours of spreadsheet and chat coordination with a streamlined workflow.</p>
       <p>
-        <img src="https://img.shields.io/badge/status-in_development-7c3aed?style=flat-square" />
+        <img src="https://img.shields.io/badge/status-stealth-7c3aed?style=flat-square" alt="Status: stealth" />
       </p>
-      <a href="https://github.com/pceventtech/Association-Tool">→ View repo</a>
+      <a href="https://github.com/pceventtech/Association-Tool">→ Explore the project</a>
     </td>
   </tr>
 </table>
