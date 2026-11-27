@@ -36,7 +36,7 @@ Business and strategy consultant, builder and entrepreneur working at the inters
 ## 🧠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,firebase,supabase,gcp,vercel,docker,git,github&theme=dark&perline=10" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,firebase,supabase,gcp,vercel,docker,git" alt="Skills" />
 </p>
 
 <p align="center">
