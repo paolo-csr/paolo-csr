@@ -20,7 +20,7 @@
 Business and strategy consultant, builder and entrepreneur working at the intersection of **product design, AI and automation**. I design and ship AI-powered tools, from **multi-agent systems** and **LLM workflows** to **full-stack web apps**.
 
 - 🎓 Currently doing my **MSc in Analytics & AI (MAAI)** at **ESMT Berlin**
-- 🛠️ Building my own products under **PeakLab**
+- 🛠️ Building my own products under **Gemcode Labs**
 - ⚡ Turning ideas into working prototypes, fast
 
 ---
@@ -36,7 +36,7 @@ Business and strategy consultant, builder and entrepreneur working at the inters
 ## 🧠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,firebase,gcp,vercel,git,github&theme=dark&perline=10" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,firebase,supabase,gcp,vercel,docker,git,github&theme=dark&perline=10" alt="Skills" />
 </p>
 
 <p align="center">
@@ -46,7 +46,10 @@ Business and strategy consultant, builder and entrepreneur working at the inters
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Copilot_Studio-5A2FC2?style=for-the-badge&logoColor=white" alt="Copilot Studio" />
   <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI" />
+  <img src="https://img.shields.io/badge/TwentyCRM-self--hosted-111827?style=for-the-badge" alt="Self-hosted TwentyCRM" />
 </p>
+
+Firm in the Microsoft Suite, including **PowerPoint, Excel, Word and Power Platform**.
 
 ---
 
@@ -61,14 +64,6 @@ Business and strategy consultant, builder and entrepreneur working at the inters
         <img src="https://img.shields.io/badge/status-in_development-7c3aed?style=flat-square" />
       </p>
       <a href="https://github.com/pceventtech/Association-Tool">→ View repo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>♟️ PeakChess</h3>
-      <p>A chess improvement platform built to help players train smarter.</p>
-      <p>
-        <img src="https://img.shields.io/badge/status-in_development-7c3aed?style=flat-square" />
-      </p>
-      <a href="YOUR_REPO_LINK">→ View repo</a>
     </td>
   </tr>
 </table>
